@@ -55,7 +55,7 @@ const Hero = () => (
           </motion.button>
 
           <a
-            href="/assets/resume/GauravKadam_Resume.pdf"
+            href="https://drive.google.com/file/d/1-Xh5I9gWHevMcNx1BrocA_JcXZMSrgMC/view?usp=drivesdk"
             target="_blank"
             rel="noopener noreferrer"
           >
